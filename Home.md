@@ -2,4 +2,4 @@
 
 ## Meeskond
 
-Meeskonna liikmed on Mikk Tark ja Sander Jenk.
+Meeskonna liikmed on Mikk Tark, Sander Jenk ja Marko Käär.
