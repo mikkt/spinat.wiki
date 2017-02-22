@@ -1,3 +1,5 @@
+### Kokku: 
+
 ## 1. etapp **10p**
 
 * 1.10 Rakenduse koodirepositooriumi ülesseadmine **1p**
