@@ -27,3 +27,5 @@
 ### Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?
 
 ## Punktide plaan ja ajakava
+
+[Projektiplaan](https://github.com/mikkt/spinat/wiki/Punktide-plaan-ja-ajakava)
