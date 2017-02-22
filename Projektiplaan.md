@@ -6,6 +6,7 @@
 * CSS
 * PHP
 * SQL
+* Javascript
 * AJAX
 * Codeigniter
 * Bootstrap
