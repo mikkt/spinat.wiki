@@ -1,5 +1,5 @@
 Rakendusel peab olema kasutaja loomise, sisselogimise ja väljalogimise funktsionaalsus.  
-Kasutajal peab olema võimalik muuta oma e-maili, parooli jms. seadmeid.
+Kasutajal peab olema võimalik muuta oma e-maili, parooli jms. seadeid.
 
 Kasutajal peab olema võimalik lisada ja muuta oma kaalu, pikkust, vanust.  
 Kasutajal peab olema võimalik näha oma päevast kaloraaži, mis arvutatakse välja kaalu, pikkuse ja vanuse järgi.  
