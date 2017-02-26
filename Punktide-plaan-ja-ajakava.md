@@ -1,5 +1,8 @@
 ### Kokku: 
 
+Kokku 138.2 + 5p funktsionaalsusest = 143.2p
+Lisaks jooksvalt etapiti vastavus WCAG 2.0 standardile millest kuni 12p võimalik lisaks saada.
+
 ## 1. etapp **10p**
 
 * 1.10 Rakenduse koodirepositooriumi ülesseadmine **1p**
@@ -24,7 +27,7 @@
 * 2.4 AJAX kasutamine **4.2p**
 * 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) **4.2p**
 
-## 3. etapp **18.6p**
+## 3. etapp **22.2p**
 
 * (X)HTML kehtivus **2p**
 * CSS kehtivus **2p**
@@ -35,8 +38,9 @@
 * 1.7 AJAX viited (bookmarks) **1.2p**
 * 2.3 Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...) **3.6p**
 * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust **3.6p**
+* 2.1 Andmete surumine (st. data push) **3.6p**
 
-## 4. etapp 
+## 4. etapp **15p**
 
 * (X)HTML kehtivus **2p**
 * CSS kehtivus **2p**
@@ -44,27 +48,33 @@
 * Aknasuuruste tugi **1p**
 * Heade praktikate järgimine **3p**  
 * 2.8 mitmekeelne kasutajaliides **3p**
+* 2.7 XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks) **3p**
 
-## 5. etapp
-
-* (X)HTML kehtivus **2p**
-* CSS kehtivus **2p**
-* Veebilehitsejate tugi **1p**
-* Aknasuuruste tugi **1p**
-* Heade praktikate järgimine **3p**  
-
-## 6. etapp
+## 5. etapp **18.6p**
 
 * (X)HTML kehtivus **2p**
 * CSS kehtivus **2p**
 * Veebilehitsejate tugi **1p**
 * Aknasuuruste tugi **1p**
 * Heade praktikate järgimine **3p**  
+* 2.5 Veebilehel sisu esitamine kaardil **2.4p**
+* 3.2 Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp) **7.2p**
 
-## 7. etapp
+## 6. etapp **29p**
 
 * (X)HTML kehtivus **2p**
 * CSS kehtivus **2p**
 * Veebilehitsejate tugi **1p**
 * Aknasuuruste tugi **1p**
-* Heade praktikate järgimine **3p**  
+* Heade praktikate järgimine **3p**
+* 3.3 Automaattestid (tähtajaline, 6. etapp) **6p**
+* 3.4 Jõudlustestid (tähtajaline, 6. etapp) **6p**
+
+## 7. etapp **10.2p**
+
+* (X)HTML kehtivus **2p**
+* CSS kehtivus **2p**
+* Veebilehitsejate tugi **1p**
+* Aknasuuruste tugi **1p**
+* Heade praktikate järgimine **3p** 
+* 2.2 Pangalingi kasutamine **1.2p**
