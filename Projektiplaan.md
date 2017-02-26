@@ -4,11 +4,10 @@
 
 * HTML
 * CSS
-* PHP
+* PHP w/ Codeigniter
 * SQL
 * Javascript
 * AJAX
-* Codeigniter
 * Bootstrap
 
 ## Meeskonna ja rollide kirjeldus
