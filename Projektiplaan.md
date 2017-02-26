@@ -12,19 +12,20 @@
 
 ## Meeskonna ja rollide kirjeldus
 
-### Kuidas te näete et teie meeskonnas rollid jagunevad?
+### Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meeskonnas? Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt?  
+Kõik teevad kõike. Üritame teha nii, et iga tiimi liige saaks nii back-endi kui front-endi kogemuse ning et kõik saaksid süsteemist aru. 
 
-### Kes tegeleb millega meeskonnas?
+### Kes on projekti juht? Või eksperimenteerite ilma juhita?  
+Eksperimenteerime ilma juhita.
 
-### Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt?
+### Kuidas jaotate ülesandeid?  
+Üritame kõik võrdselt osadeks ära jaotada.
 
-### Kes on projekti juht? Või eksperimenteerite ilma juhita? 
+### Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem?  
+Teeme suurema osa alguse poole ära, et pärast lihtsam oleks.
 
-### Kuidas jaotate ülesandeid? 
-
-### Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? 
-
-### Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?
+### Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?  
+Igaüks teeb oma kodus, kokku saame praktikumis ning vajadusel võime organiseerida kokkusaamisi.
 
 ## Punktide plaan ja ajakava
 
