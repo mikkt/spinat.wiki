@@ -1,6 +1,6 @@
 ### Kokku: 
 
-Kokku 138.2 + 5p funktsionaalsusest = 143.2p
+Kokku 138.2 + 5p funktsionaalsusest = 143.2p  
 Lisaks jooksvalt etapiti vastavus WCAG 2.0 standardile millest kuni 12p võimalik lisaks saada.
 
 ## 1. etapp **10p**
