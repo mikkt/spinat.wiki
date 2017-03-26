@@ -1,0 +1,2 @@
+1.6 interaktiivne ehk rakendusesisene abiinfo 1.2p - [http://spinat.cs.ut.ee/](http://spinat.cs.ut.ee/) kui hoverida hiirega avalehel kasutajanime ja parooli lahtritel, tekib tooltip. Samuti on tooltip [toiduainete](http://spinat.cs.ut.ee/index.php/pages/toiduained) lehel kui hoverida "Otsi toiduainet" kõrval oleva küsimärgi peal.  
+1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili 1.4p - [link](https://github.com/mikkt/spinat/blob/master/application/views/templates/header.php)
