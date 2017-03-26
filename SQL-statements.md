@@ -6,7 +6,7 @@ DELIMITER ;`
 
 insertUser protseduur uue kasutaja sisestamiseks andmebaasi  
 `DELIMITER $$
-CREATE PROCEDURE `insertUser`(i_username VARCHAR(30), i_password VARCHAR(150), i_email VARCHAR(50))
+CREATE PROCEDURE insertUser(i_username VARCHAR(30), i_password VARCHAR(150), i_email VARCHAR(50))
 BEGIN
     INSERT INTO User (username, password, email) VALUES (i_username, i_password, i_email);
 END$$
