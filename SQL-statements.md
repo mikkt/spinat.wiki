@@ -3,3 +3,11 @@ insertIngredient protseduur toiduaine sisestamiseks andmebaasi
 CREATE PROCEDURE insertIngredient(ingredient_name VARCHAR(50), carbohydrates INT(11), protein INT(11), fat INT(11), ingredient_energy INT(11)) BEGIN INSERT INTO ingredient (ingredient_name, carbohydrates, protein, fat, ingredient_energy) VALUES (ingredient_name, carbohydrates, protein, fat, ingredient_energy);  
 END$$  
 DELIMITER ;`
+
+insertUser protseduur uue kasutaja sisestamiseks andmebaasi  
+`DELIMITER $$
+CREATE PROCEDURE `insertUser`(i_username VARCHAR(30), i_password VARCHAR(150), i_email VARCHAR(50))
+BEGIN
+    INSERT INTO User (username, password, email) VALUES (i_username, i_password, i_email);
+END$$
+DELIMITER ;`
