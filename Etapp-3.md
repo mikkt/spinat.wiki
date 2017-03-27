@@ -4,6 +4,8 @@
 
 (X)HTML kehtivus - testitud avalikud lehed [http://spinat.cs.ut.ee/index.php/Pages/registreeru](http://spinat.cs.ut.ee/index.php/Pages/registreeru) ja [http://spinat.cs.ut.ee/](http://spinat.cs.ut.ee/).  
 
+2.5 Veebilehel sisu esitamine kaardil - [http://spinat.cs.ut.ee/index.php/pages/kontakt](http://spinat.cs.ut.ee/index.php/pages/kontakt) Kaardil on marker, markeril klikkides avaneb infowindow.  
+
 CSS kehtivus korras.  
 
 WCAG kehtivus avalike lehtede [http://spinat.cs.ut.ee/index.php/Pages/registreeru](http://spinat.cs.ut.ee/index.php/Pages/registreeru) ja [http://spinat.cs.ut.ee/index.php/Pages/registreeru](http://spinat.cs.ut.ee/index.php/Pages/registreeru) puhul AAA.
