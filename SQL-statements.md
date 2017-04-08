@@ -1,3 +1,5 @@
+Protseduurid  
+
 insertIngredient protseduur toiduaine sisestamiseks andmebaasi  
 `DELIMITER //  
 CREATE PROCEDURE insertIngredient(ingredient_name VARCHAR(50), carbohydrates INT(11), protein INT(11), fat INT(11), ingredient_energy INT(11)) BEGIN INSERT INTO ingredient (ingredient_name, carbohydrates, protein, fat, ingredient_energy) VALUES (ingredient_name, carbohydrates, protein, fat, ingredient_energy);  
@@ -18,4 +20,12 @@ CREATE PROCEDURE countIngredients()
 BEGIN
 	SELECT COUNT(*) AS ingredientCount FROM Ingredient;
 END//
-DELIMITER ;`
+DELIMITER ;`  
+
+Views
+
+ingredients_view toiduainete tabeli view  
+`CREATE VIEW ingredients_view AS SELECT ingredient_name, carbohydrates, protein, fat, ingredient_energy FROM Ingredient;`  
+
+user_login_view kasutajate tabeli view  
+`CREATE VIEW user_login_view AS SELECT user_id, username, password FROM user;`
