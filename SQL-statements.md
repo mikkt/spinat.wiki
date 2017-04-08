@@ -14,7 +14,8 @@ BEGIN
 END//
 DELIMITER ;`  
 
-countIngredients protseduur toiduainete arvu saamiseks
+countIngredients protseduur toiduainete arvu saamiseks  
+
 `DELIMITER //
 CREATE PROCEDURE countIngredients()
 BEGIN
