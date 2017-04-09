@@ -24,7 +24,7 @@ DELIMITER ;`
 
 createMeal protseduur uue söögikorra loomiseks  
 `DELIMITER $$
-CREATE DEFINER=`root`@`localhost` PROCEDURE `createMeal`(user_id INT(20), meal_type INT(1), meal_date DATE)
+CREATE PROCEDURE createMeal(user_id INT(20), meal_type INT(1), meal_date DATE)
 BEGIN
 	INSERT INTO Meal (user_id, meal_type, meal_date) VALUES (user_id, meal_type, meal_date);
 END$$
@@ -32,7 +32,7 @@ DELIMITER ;`
 
 addIngredientToMeal protseduur toiduaine toidukorda lisamiseks  
 `DELIMITER $$
-CREATE DEFINER=`root`@`localhost` PROCEDURE `addIngredientToMeal`(meal_id INT(20), ingredient_id INT(20), amount FLOAT)
+CREATE PROCEDURE addIngredientToMeal (meal_id INT(20), ingredient_id INT(20), amount FLOAT)
 BEGIN
 	INSERT INTO Meal_ingredient (meal_id, ingredient_id, amount) VALUES (meal_id, ingredient_id, amount);
 END$$
