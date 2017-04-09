@@ -47,7 +47,7 @@ ingredients_view toiduainete tabeli view
 user_login_view kasutajate tabeli view  
 `CREATE VIEW user_login_view AS SELECT user_id, username, password FROM user;`  
 
-meal_ingredients_view toidukorda kuuluvate toiduainete view
+meal_ingredients_view toidukorda kuuluvate toiduainete view  
 `CREATE VIEW meal_ingredients_view AS SELECT Meal_ingredient.meal_id, Meal_ingredient.amount, Ingredient.ingredient_name, Ingredient.carbohydrates, Ingredient.protein, Ingredient.fat, Ingredient.ingredient_energy
 FROM Meal_ingredient
 INNER JOIN Ingredient ON Meal_ingredient.ingredient_id=Ingredient.ingredient_id;`
