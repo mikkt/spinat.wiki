@@ -31,12 +31,12 @@ END$$
 DELIMITER ;`  
 
 addIngredientToMeal protseduur toiduaine toidukorda lisamiseks  
-DELIMITER $$
+`DELIMITER $$
 CREATE DEFINER=`root`@`localhost` PROCEDURE `addIngredientToMeal`(meal_id INT(20), ingredient_id INT(20), amount FLOAT)
 BEGIN
 	INSERT INTO Meal_ingredient (meal_id, ingredient_id, amount) VALUES (meal_id, ingredient_id, amount);
 END$$
-DELIMITER ;  
+DELIMITER ;`  
 
 
 Views
