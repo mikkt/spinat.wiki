@@ -4,4 +4,4 @@
 
 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele - [Trükkides otsinguribasse jäävad tabelisse vaid otsingusõnet sisaldavad kirjed](http://spinat.cs.ut.ee/index.php/pages/toiduained), [js](https://github.com/mikkt/spinat/blob/master/media/js/filterTable.js)     
 
-2.8 Mitmekeelne kasutajaliides - Navbari paremas otsas on dropdown menu, millega on võimalik valida eesti ja inglise keelte vahel. Kõik peale form validationite peaks tõlgitud olema.
+2.8 Mitmekeelne kasutajaliides - Navbari paremas otsas on dropdown menu, millega on võimalik valida eesti ja inglise keelte vahel. Kõik peale form validationite peaks tõlgitud olema.  
