@@ -38,6 +38,12 @@ BEGIN
 END$$
 DELIMITER ;`  
 
+countIngredients protseduur toiduainete arvu saamiseks  
+`CREATE DEFINER=`spinatcsut`@`localhost` PROCEDURE `countIngredients`()
+BEGIN
+	SELECT COUNT(*) AS ingredientCount FROM Ingredient;
+END`
+
 
 Views
 
