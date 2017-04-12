@@ -56,4 +56,7 @@ user_login_view kasutajate tabeli view
 meal_ingredients_view toidukorda kuuluvate toiduainete view  
 `CREATE VIEW meal_ingredients_view AS SELECT Meal_ingredient.meal_id, Meal_ingredient.amount, Ingredient.ingredient_name, Ingredient.carbohydrates, Ingredient.protein, Ingredient.fat, Ingredient.ingredient_energy
 FROM Meal_ingredient
-INNER JOIN Ingredient ON Meal_ingredient.ingredient_id=Ingredient.ingredient_id;`
+INNER JOIN Ingredient ON Meal_ingredient.ingredient_id=Ingredient.ingredient_id;`  
+
+meal_view toidukordade tabeli view  
+`CREATE VIEW meal_view AS SELECT user_id, meal_id, meal_type, meal_date FROM Meal;`
