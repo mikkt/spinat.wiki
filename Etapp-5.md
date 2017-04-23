@@ -1,1 +1,4 @@
-xml
+2.7 XML-põhiste keelte kooskasutus - XML [fail](https://github.com/mikkt/spinat/blob/master/media/xml/contact.xml) media/xml kaustas, [Kontakt leht](https://github.com/mikkt/spinat/blob/master/application/views/pages/kontakt.php)  
+
+
+2.4 AJAX kasutamine - [js kood](https://github.com/mikkt/spinat/blob/master/media/js/clickRow.js), kasutamiseks minna [kalendri](http://spinat.cs.ut.ee/index.php/pages/kalender) lehele, valida päev, klikkida paremas olevas tabelis mõnele reale ja siis vajutada "Lisa menüüsse". Hetkel vajalik lehe refreshimine et vasakul tabelis kuvaks, aga plaanis on see ka ajaxiga teha.
