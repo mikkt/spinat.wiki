@@ -46,11 +46,20 @@ END`
 
 increaseAmount protseduur toiduaine koguse suurendamiseks  
 `DELIMITER $$
-CREATE PROCEDURE `increaseAmount`(meal_id_in INT(20), ingredient_id_in INT(20), amount_in FLOAT)
+CREATE PROCEDURE  increaseAmount (meal_id_in INT(20), ingredient_id_in INT(20), amount_in FLOAT)
 BEGIN
 	UPDATE meal_ingredient SET amount = amount + amount_in WHERE meal_id = meal_id_in AND ingredient_id = ingredient_id_in;
 END$$
 DELIMITER ;`  
+
+removeIngredient protseduur toiduaine eemaldamiseks toidukorrast  
+`DELIMITER $$
+CREATE PROCEDURE removeIngredient (meal_id_in INT(20), ingredient_id_in INT(20))
+BEGIN
+	DELETE FROM meal_ingredient WHERE meal_id = meal_id_in AND ingredient_id = ingredient_id_in;
+END$$
+DELIMITER ;`  
+
 
 
 Views
