@@ -92,6 +92,14 @@ BEGIN
 END$$
 DELIMITER ;`  
 
+changeWeigh protseduur kaalu vahetamiseks  
+`DELIMITER $$
+CREATE PROCEDURE changeWeight (user_id_in INT(11), weight_in FLOAT)
+BEGIN 
+	UPDATE User SET weight = weight_in WHERE user_id = user_id_in;
+END$$
+DELIMITER ;`  
+
 
 Views
 
