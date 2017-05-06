@@ -60,7 +60,13 @@ BEGIN
 END$$
 DELIMITER ;`  
 
-
+changeEmail protseduur e-maili vahetamiseks  
+`DELIMITER $$
+CREATE PROCEDURE changeEmail(IN user_id_in VARCHAR(30), IN newEmail VARCHAR(50))
+BEGIN 
+	UPDATE User SET email = newEmail WHERE user_id = user_id_in;
+END$$
+DELIMITER ;`
 
 Views
 
