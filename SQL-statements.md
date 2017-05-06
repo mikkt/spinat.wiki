@@ -84,6 +84,14 @@ BEGIN
 END$$
 DELIMITER ;`  
 
+changeHeight protseduur pikkuse vahetamiseks  
+`DELIMITER $$
+CREATE PROCEDURE changeHeight (user_id_in INT(11), height_in FLOAT)
+BEGIN
+	UPDATE User SET height = height_in WHERE user_id = user_id_in;
+END$$
+DELIMITER ;`  
+
 
 Views
 
