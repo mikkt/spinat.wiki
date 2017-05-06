@@ -66,7 +66,16 @@ CREATE PROCEDURE changeEmail(IN user_id_in VARCHAR(30), IN newEmail VARCHAR(50))
 BEGIN 
 	UPDATE User SET email = newEmail WHERE user_id = user_id_in;
 END$$
-DELIMITER ;`
+DELIMITER ;`  
+
+changePassword protseduur parooli vahetamiseks  
+`DELIMITER $$
+CREATE PROCEDURE changePassword (user_id_in INT(11), newPassword VARCHAR(150))
+BEGIN
+	UPDATE User SET User.password = newPassword WHERE user_id = user_id_in;
+END$$
+DELIMITER ;`  
+
 
 Views
 
