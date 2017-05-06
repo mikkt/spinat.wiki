@@ -64,7 +64,7 @@ changeEmail protseduur e-maili vahetamiseks
 `DELIMITER $$
 CREATE PROCEDURE changeEmail(IN user_id_in VARCHAR(30), IN newEmail VARCHAR(50))
 BEGIN 
-	UPDATE User SET email = newEmail WHERE user_id = user_id_in;
+	UPDATE user SET email = newEmail WHERE user_id = user_id_in;
 END$$
 DELIMITER ;`  
 
@@ -72,7 +72,7 @@ changePassword protseduur parooli vahetamiseks
 `DELIMITER $$
 CREATE PROCEDURE changePassword (user_id_in INT(11), newPassword VARCHAR(150))
 BEGIN
-	UPDATE User SET User.password = newPassword WHERE user_id = user_id_in;
+	UPDATE user SET User.password = newPassword WHERE user_id = user_id_in;
 END$$
 DELIMITER ;`  
 
@@ -80,7 +80,7 @@ changeAge protseduur vanuse vahetamiseks
 `DELIMITER $$
 CREATE PROCEDURE changeAge (user_id_in INT(11), age_in INT(2))
 BEGIN
-	UPDATE User SET age = age_in WHERE user_id = user_id_in;
+	UPDATE user SET age = age_in WHERE user_id = user_id_in;
 END$$
 DELIMITER ;`  
 
@@ -88,7 +88,7 @@ changeHeight protseduur pikkuse vahetamiseks
 `DELIMITER $$
 CREATE PROCEDURE changeHeight (user_id_in INT(11), height_in FLOAT)
 BEGIN
-	UPDATE User SET height = height_in WHERE user_id = user_id_in;
+	UPDATE user SET height = height_in WHERE user_id = user_id_in;
 END$$
 DELIMITER ;`  
 
@@ -96,7 +96,7 @@ changeWeigh protseduur kaalu vahetamiseks
 `DELIMITER $$
 CREATE PROCEDURE changeWeight (user_id_in INT(11), weight_in FLOAT)
 BEGIN 
-	UPDATE User SET weight = weight_in WHERE user_id = user_id_in;
+	UPDATE user SET weight = weight_in WHERE user_id = user_id_in;
 END$$
 DELIMITER ;`  
 
