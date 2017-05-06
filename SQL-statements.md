@@ -76,6 +76,14 @@ BEGIN
 END$$
 DELIMITER ;`  
 
+changeAge protseduur vanuse vahetamiseks  
+`DELIMITER $$
+CREATE PROCEDURE changeAge (user_id_in INT(11), age_in INT(2))
+BEGIN
+	UPDATE User SET age = age_in WHERE user_id = user_id_in;
+END$$
+DELIMITER ;`  
+
 
 Views
 
