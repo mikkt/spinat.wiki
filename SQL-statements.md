@@ -129,4 +129,8 @@ email_view view kasutaja id ja emailiga emaili vahetamise protseduuri jaoks
 `CREATE VIEW email_view AS SELECT user_id, email FROM User;`  
 
 user_data_view kasutaja vanuse, kaalu, pikkuse ja kaalueesmärgi jaoks  
-`CREATE VIEW user_data_view AS SELECT user_id, age, height, weight, weight_goal FROM user;`
+`CREATE VIEW user_data_view AS SELECT user_id, age, height, weight, weight_goal FROM user;`  
+
+meal_sum_view toidukorra kogu energia ja koguse kuvamiseks  
+`CREATE VIEW meal_sum_view  AS  select meal_id, sum(meal_ingredients_view.amount) AS sum_amount,sum(meal_ingredients_view.ingredient_energy) AS sum_ingredient_energy from meal_ingredients_view group by meal_ingredients_view.meal_id ;
+`
