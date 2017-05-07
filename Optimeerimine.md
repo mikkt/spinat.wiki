@@ -1,6 +1,6 @@
 # Optimeerimine
 
-## Optimieerimise eelsed näitajad
+## Optimieerimiseelsed näitajad
 Pildid käivad kasutaja päeva vaate kohta (kuvatakse pärast kasutaja sisse logimist)
 ### Tavalise värskenduse (F5) korral - 8.5kB, 918ms
 ![Ennem f5](https://i.gyazo.com/3fc30122746032f437df68e5bdd13e3a.png)
