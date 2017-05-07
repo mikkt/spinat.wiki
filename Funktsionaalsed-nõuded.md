@@ -24,7 +24,8 @@ ingredient (ingredient_id, ingredient_name, carbohydrates, protein, ...)
 recipe_ingredient (recipe_id, ingredient_id, energy)
   
 
-Minimaalsed funktsionaalsed nõuded testimisel kasutamiseks:  
+
+## Minimaalsed funktsionaalsed nõuded testimisel kasutamiseks:  
 
 Rakendusel peab olema kasutaja loomise, sisselogimise ja väljalogimise funktsionaalsus.  
 Kasutajal peab olema võimalik muuta oma e-maili, parooli jms. seadeid.  
