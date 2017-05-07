@@ -128,5 +128,5 @@ meal_view toidukordade tabeli view
 email_view view kasutaja id ja emailiga emaili vahetamise protseduuri jaoks  
 `CREATE VIEW email_view AS SELECT user_id, email FROM User;`  
 
-user_data_view kasutaja vanuse, kaalu ja pikkuse jaoks  
-`CREATE VIEW user_data_view AS SELECT user_id, age, height, weight FROM User;`
+user_data_view kasutaja vanuse, kaalu, pikkuse ja kaalueesmärgi jaoks  
+`CREATE VIEW user_data_view AS SELECT user_id, age, height, weight, weight_goal FROM user;`
