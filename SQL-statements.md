@@ -92,11 +92,19 @@ BEGIN
 END$$
 DELIMITER ;`  
 
-changeWeigh protseduur kaalu vahetamiseks  
+changeWeight protseduur kaalu vahetamiseks  
 `DELIMITER $$
 CREATE PROCEDURE changeWeight (user_id_in INT(11), weight_in FLOAT)
 BEGIN 
 	UPDATE user SET weight = weight_in WHERE user_id = user_id_in;
+END$$
+DELIMITER ;`  
+
+changeWeightGoal protseduur kaalueesmärgi muutmiseks  
+`DELIMITER $$
+CREATE PROCEDURE changeWeightGoal (user_id_in INT(11), new_goal FLOAT)
+BEGIN
+	UPDATE user SET weight_goal = new_goal WHERE user_id = user_id_in;
 END$$
 DELIMITER ;`  
 
@@ -107,7 +115,7 @@ ingredients_view toiduainete tabeli view
 `CREATE VIEW ingredients_view AS SELECT ingredient_name, carbohydrates, protein, fat, ingredient_energy FROM Ingredient;`  
 
 user_login_view kasutajate tabeli view  
-`CREATE VIEW user_login_view AS SELECT user_id, username, password FROM user;`  
+`CREATE VIEW user_login_view AS SELECT user_id, username, password FROM user;`    
 
 meal_ingredients_view toidukorda kuuluvate toiduainete view  
 `CREATE VIEW meal_ingredients_view AS SELECT Meal_ingredient.meal_id, Meal_ingredient.amount, Ingredient.ingredient_name, Ingredient.carbohydrates, Ingredient.protein, Ingredient.fat, Ingredient.ingredient_energy
