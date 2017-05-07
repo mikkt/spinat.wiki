@@ -37,4 +37,4 @@ Kasutajal peab olema võimalik lisada ja muuta oma soovitud kaalueesmärki.
 Kasutajal peab olema võimalik näha/otsida ja lisada toiduaineid.  
 
 Toitumispäevikus peab olema võimalik igale päevale lisada toiduaineid ning neid hiljem vaadata/muuta.  
-Toitumispäevikusse lisatud toiduained peavad arvestama kasutaja päevast kaloraaži.
+//Toitumispäevikusse lisatud toiduained peavad arvestama kasutaja päevast kaloraaži.
